@@ -1742,3 +1742,7 @@ done: +0 new, 0 expired, 60 deals total, 4 sources
 mirrored to LXI
 pushed + jsDelivr purged
 done: +0 new, 0 expired, 60 deals total, 4 sources
+To github.com:renshui0017/deal-hunter.git
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 715eaab0745b2e2c874167fa4364b10f48634f8b but expected 94055326506884c49d6af089ba8d704a9b07276a)
+error: failed to push some refs to 'github.com:renshui0017/deal-hunter.git'
+done: +0 new, 0 expired, 60 deals total, 4 sources
