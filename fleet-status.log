@@ -1158,3 +1158,25 @@ remove the file manually to continue.
 no status change
 fleet status updated 2026-11-28T17:11:41Z
 fleet status updated 2026-11-28T17:26:49Z
+warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 8f5e01325addc1929a22317252f4ae953cfca801.
+error: Your local changes to the following files would be overwritten by merge:
+	deals.json
+	fleet-status.json
+	fleet-status.log
+	last_run.json
+	loop.log
+	seen.json
+	watchlist_state.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 8f5e01325addc1929a22317252f4ae953cfca801
+output, run
+$ git reset --hard
+to recover.
+no status change
+fleet status updated 2026-11-28T17:41:59Z
+fleet status updated 2026-11-28T18:27:28Z
