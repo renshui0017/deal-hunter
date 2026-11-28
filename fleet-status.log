@@ -1148,3 +1148,13 @@ fleet status updated 2026-11-28T16:10:55Z
 fleet status updated 2026-11-28T16:26:04Z
 fleet status updated 2026-11-28T16:41:18Z
 fleet status updated 2026-11-28T16:56:32Z
+fatal: Unable to create '/data/home/deal-hunter/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
+no status change
+fleet status updated 2026-11-28T17:11:41Z
+fleet status updated 2026-11-28T17:26:49Z
