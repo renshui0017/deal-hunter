@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T02:20:25Z",
+  "run_at": "2026-11-29T02:50:42Z",
   "sources": [
     {
       "name": "Reddit r/freebies",
@@ -59,44 +59,44 @@
   ],
   "link_checks": [
     {
-      "id": "keybank-select-500",
+      "id": "software-firefox-vpn-unlimited",
       "http": 200
     },
     {
-      "id": "aws-free-plan-200",
-      "http": 200
-    },
-    {
-      "id": "ai-ant-ling-32-flash-free",
-      "http": 200
-    },
-    {
-      "id": "perplexity-edu-pro-half",
-      "http": 200
-    },
-    {
-      "id": "grass-stage2-usdc-claim",
-      "http": 200
-    },
-    {
-      "id": "other-free-nodes-zhuhaiuk",
-      "http": 200
-    },
-    {
-      "id": "midjourney-annual-20off",
-      "http": 200
-    },
-    {
-      "id": "suno-free-plan-50",
-      "http": 200
-    },
-    {
-      "id": "leonardo-leo20",
-      "http": 200
-    },
-    {
-      "id": "sofi-checking-400",
+      "id": "bybit-card-welcome-120",
       "http": 403
+    },
+    {
+      "id": "azure-for-students-100",
+      "http": 200
+    },
+    {
+      "id": "dbs-treasures-hk-53800",
+      "http": 200
+    },
+    {
+      "id": "mexc-daily-checkin-s2",
+      "http": 200
+    },
+    {
+      "id": "asentum-testnet-xp",
+      "http": 200
+    },
+    {
+      "id": "openart-90-credits",
+      "http": 200
+    },
+    {
+      "id": "kalos-testnet-points",
+      "http": 200
+    },
+    {
+      "id": "hsbc-hk-mainland-dining-3pct",
+      "http": 200
+    },
+    {
+      "id": "google-ai-pro-student-year",
+      "http": 200
     }
   ],
   "total_deals": 58
