@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:20:20Z",
+  "updated_at": "2026-11-29T00:49:35Z",
   "deals": [
     {
       "category": "ai",
@@ -283,7 +283,7 @@
       "value_score": 78,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-11-28 20:39 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "software",
@@ -320,7 +320,7 @@
       "value_score": 75,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-11-28 20:39 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "ucard",
@@ -349,7 +349,7 @@
       "value_score": 75,
       "verified_at": "2026-11-13",
       "official_link_verified": true,
-      "last_checked": "2026-11-28 20:39 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "vps",
@@ -377,35 +377,7 @@
       "value_score": 75,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-11-28 20:39 UTC"
-    },
-    {
-      "category": "crypto",
-      "conditions": "Stage 6 参与者且积分 ≥10000；选择了全额归属（full vesting）选项的用户方可领取，该选择不可更改",
-      "cost_type": "真正免费",
-      "end": "2026-11-28",
-      "id": "aster-stage6-claim",
-      "name": "Aster Stage 6 空投领取（ASTER）",
-      "official_link": "https://www.bitrue.com/blog/upcoming-crypto-airdrops-november-2026",
-      "regions": [
-        "全球"
-      ],
-      "risk": "截止日期两来源冲突：Bitrue 引官方页称 11-28 12:00 UTC，Bittime 称 12-04；务必以 Aster 官方分配页为准；只用官方链接领取，警惕假冒领取页；领取需付链上 Gas 官方活动页直链待确认，当前链接为可信汇总页，请以官网为准。",
-      "source": "Bitrue 11月空投日历（引 Aster 官方分配页）",
-      "source_link": "https://www.bitrue.com/blog/upcoming-crypto-airdrops-november-2026",
-      "start": "2026-10-28",
-      "status": "active",
-      "steps": [
-        "打开 Aster 官方空投分配页查询资格",
-        "连接符合条件的钱包",
-        "在截止前完成领取"
-      ],
-      "summary": "Aster 第六季空投开放领取，共分发 6400 万 ASTER（占供应量 0.8%），面向积分 ≥10000 的参与者",
-      "value": "按个人积分分配，6400 万 ASTER 总池",
-      "value_score": 70,
-      "verified_at": "2026-11-13",
-      "official_link_verified": false,
-      "last_checked": "2026-11-28 20:39 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "bank",
@@ -578,34 +550,6 @@
     },
     {
       "category": "crypto",
-      "conditions": "需在活动页报名；新用户（此前无入金）首存 ≥100 USDT；净入金 2000/10000/30000 USDT 并持有 7 天分别得 100/200/300 USDT；奖池 10 万 USDT，先到先得",
-      "cost_type": "需要充值",
-      "end": "2026-11-28",
-      "id": "bingx-winter-deposit-nov26",
-      "name": "BingX 冬季存款支持节（月度奖励 Vol.2）",
-      "official_link": "https://fxtextbook.com/en/crypto/bonus",
-      "regions": [
-        "全球（部分地区受限）"
-      ],
-      "risk": "体验金仅用于合约交易、本身不可提现；需持有满 7 天；截止时间为 JST 2026-11-28 23:59 官方活动页直链待确认，当前链接为可信汇总页，请以官网为准。",
-      "source": "FX Textbook 交易所优惠汇总",
-      "source_link": "https://fxtextbook.com/en/crypto/bonus",
-      "start": null,
-      "status": "active",
-      "steps": [
-        "在 BingX 活动页报名",
-        "活动期间完成入金并持有满 7 天",
-        "体验金自动发放"
-      ],
-      "summary": "活动期间入金，新用户首存 ≥100 USDT 得 50 USDT 体验金，净入金最高再得 300 USDT",
-      "value": "最高 350 USDT 体验金/人",
-      "value_score": 60,
-      "verified_at": "2026-11-13",
-      "official_link_verified": false,
-      "last_checked": "2026-11-28 21:09 UTC"
-    },
-    {
-      "category": "crypto",
       "conditions": "曾在 Epoch 1–19 期间通过 Grass 提供带宽；通过 Grass 官方仪表板领取",
       "cost_type": "真正免费",
       "end": "2027-01-22",
@@ -658,7 +602,7 @@
       "value_score": 60,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-11-28 20:39 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "vps",
@@ -769,7 +713,7 @@
       "value_score": 55,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-11-28 20:39 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "crypto",
@@ -910,7 +854,7 @@
       "value_score": 50,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-11-28 20:39 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "crypto",
@@ -994,7 +938,7 @@
       "value_score": 50,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-11-28 20:39 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "software",
@@ -1106,7 +1050,7 @@
       "value_score": 40,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-11-28 19:02 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "bank",
@@ -1134,7 +1078,7 @@
       "value_score": 40,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-11-28 20:39 UTC"
+      "last_checked": "2026-11-29 00:49 UTC"
     },
     {
       "category": "software",
