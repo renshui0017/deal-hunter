@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-30T02:50:29Z",
+  "run_at": "2026-11-30T04:48:50Z",
   "sources": [
     {
       "name": "Reddit r/freebies",
@@ -59,43 +59,43 @@
   ],
   "link_checks": [
     {
-      "id": "software-firefox-vpn-unlimited",
+      "id": "chase-total-checking-400",
       "http": 200
     },
     {
-      "id": "bybit-card-welcome-120",
+      "id": "oracle-always-free",
+      "http": 200
+    },
+    {
+      "id": "hsbc-premier-3000",
+      "http": 200
+    },
+    {
+      "id": "standx-dusd-claim",
+      "http": 200
+    },
+    {
+      "id": "mexc-global-card",
+      "http": 200
+    },
+    {
+      "id": "bitunix-new-user-rewards",
+      "http": 200
+    },
+    {
+      "id": "uupay-virtual-card",
+      "http": 200
+    },
+    {
+      "id": "voibe-bfcm26",
+      "http": 200
+    },
+    {
+      "id": "deskrest-lifetime-5",
       "http": 403
     },
     {
-      "id": "azure-for-students-100",
-      "http": 200
-    },
-    {
-      "id": "dbs-treasures-hk-53800",
-      "http": 200
-    },
-    {
-      "id": "mexc-daily-checkin-s2",
-      "http": 200
-    },
-    {
-      "id": "asentum-testnet-xp",
-      "http": 200
-    },
-    {
-      "id": "openart-90-credits",
-      "http": 200
-    },
-    {
-      "id": "kalos-testnet-points",
-      "http": 200
-    },
-    {
-      "id": "hsbc-hk-mainland-dining-3pct",
-      "http": 200
-    },
-    {
-      "id": "ai-qiniu-conatus-2026",
+      "id": "google-ai-pro-student-year",
       "http": 200
     }
   ],
