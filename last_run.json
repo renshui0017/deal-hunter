@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-01T17:11:04Z",
+  "run_at": "2026-12-01T18:48:27Z",
   "sources": [
     {
       "name": "Reddit r/freebies",
@@ -59,43 +59,43 @@
   ],
   "link_checks": [
     {
-      "id": "grass-stage2-usdc-claim",
+      "id": "mexc-daily-checkin-s2",
       "http": 200
     },
     {
-      "id": "dbs-treasures-hk-53800",
+      "id": "asentum-testnet-xp",
       "http": 200
     },
     {
-      "id": "other-free-nodes-zhuhaiuk",
+      "id": "openart-90-credits",
       "http": 200
     },
     {
-      "id": "midjourney-annual-20off",
+      "id": "kalos-testnet-points",
       "http": 200
     },
     {
-      "id": "suno-free-plan-50",
+      "id": "hsbc-hk-mainland-dining-3pct",
       "http": 200
     },
     {
-      "id": "google-ai-pro-student-year",
+      "id": "github-student-pack",
       "http": 200
     },
     {
-      "id": "chase-total-checking-400",
+      "id": "keybank-select-500",
       "http": 200
     },
     {
-      "id": "oracle-always-free",
+      "id": "aws-free-plan-200",
       "http": 200
     },
     {
-      "id": "ai-gemini-4-hydrogen-free",
+      "id": "ai-ant-ling-32-flash-free",
       "http": 200
     },
     {
-      "id": "hsbc-premier-3000",
+      "id": "bingx-card-spending-nov26",
       "http": 200
     }
   ],
