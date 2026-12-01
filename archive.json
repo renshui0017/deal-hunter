@@ -167,6 +167,120 @@
       "verified_at": "2026-11-13",
       "official_link_verified": false,
       "last_checked": "2026-11-28 21:09 UTC"
+    },
+    {
+      "category": "ai",
+      "conditions": "七牛云账号 + 实名认证；10 亿档需任意单笔充值 >100 元且已到账（多笔不累计）",
+      "cost_type": "真正免费",
+      "end": "2026-11-30",
+      "id": "ai-qiniu-conatus-2026",
+      "name": "七牛云 Conatus Free — 实名每日 1 亿 Token",
+      "official_link": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "regions": [
+        "中国大陆"
+      ],
+      "risk": "11 月 30 日 23:59 后直接停服，不自动转付费；额度用尽请求直接被拒；匿名融合模型，背后具体模型未披露",
+      "source": "七牛云官网",
+      "source_link": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "start": "2026-10-24",
+      "status": "expired",
+      "steps": [
+        "打开活动页并登录七牛云账号",
+        "在控制台完成实名认证",
+        "创建 API Key",
+        "用模型 ID qiniu/conatus-free 调用 https://api.qnaigc.com/v1"
+      ],
+      "summary": "1024 程序员节限时免费匿名融合模型：实名认证后每日 1 亿 Token；任意单笔充值大于 100 元提升至每日 10 亿 Token；额度每日 00:00 重置，不结转。",
+      "value": "每日 1 亿 Token（按市价折算约值数十元/日）",
+      "value_score": 88,
+      "verified_at": "2026-11-13",
+      "official_link_verified": true,
+      "last_checked": "2026-11-30 22:51 UTC"
+    },
+    {
+      "category": "bank",
+      "conditions": "需在消费前成功登记；指定香港及内地超市单笔满 HK$200；10 月与 11 月分别计算上限",
+      "cost_type": "需要充值",
+      "end": "2026-11-30",
+      "id": "icbc-asia-supermarket-15",
+      "name": "工银亚洲指定超市额外 15% 回赠",
+      "official_link": "https://www.ttshuoka.com/blog/hong-kong-bank-promotions-october-2026-guide",
+      "regions": [
+        "香港",
+        "中国大陆（指定内地超市）"
+      ],
+      "risk": "需提前登记，漏登记不计；指定超市与交易资格以银行认定为准；11 月为活动最后一个月 官方活动页直链待确认，当前链接为可信汇总页，请以官网为准。",
+      "source": "TT说卡 香港银行活动攻略（2026-10-08 整理）",
+      "source_link": "https://www.ttshuoka.com/blog/hong-kong-bank-promotions-october-2026-guide",
+      "start": "2026-10-01",
+      "status": "expired",
+      "steps": [
+        "在工银亚洲渠道登记活动",
+        "用合资格信用卡在指定超市单笔消费满 HK$200",
+        "回赠按月发放"
+      ],
+      "summary": "工银亚洲合资格信用卡在指定香港及内地超市单笔满 HK$200，享额外 15% 回赠，每月最高 HK$300",
+      "value": "每月最高 HK$300，10–11 月合计最高 HK$600",
+      "value_score": 55,
+      "verified_at": "2026-11-13",
+      "official_link_verified": false,
+      "last_checked": "2026-11-30 21:50 UTC"
+    },
+    {
+      "category": "software",
+      "conditions": "结账时输入 BFCM26；月付计划折扣长期有效；新账号可先 7 天免费试用全部 Work 功能，无需信用卡；Mac 与 Windows 可用",
+      "cost_type": "需要充值",
+      "end": "2026-11-30",
+      "id": "voibe-bfcm26",
+      "name": "Voibe 黑五 25% 折扣（码 BFCM26，终身版 $149.25 起）",
+      "official_link": "https://www.getvoibe.com/resources/best-black-friday-ai-saas-deals-2026/",
+      "regions": [
+        "全球"
+      ],
+      "risk": "无 iPhone/Android App；会议记录需联网；先试用再购买，避免冲动消费",
+      "source": "Voibe 官网黑五优惠页（2026-11-07 核查）",
+      "source_link": "https://www.getvoibe.com/resources/best-black-friday-ai-saas-deals-2026/",
+      "start": null,
+      "status": "expired",
+      "steps": [
+        "下载 Voibe 免费试用 7 天",
+        "确认需要后在结账时输入 BFCM26",
+        "选择月付或终身版完成购买"
+      ],
+      "summary": "AI 听写与会议记录工具 Voibe 黑五全场 25% 折扣，终身版 Dictation $149.25（原价 $199），Work 终身版 $299.25（原价 $399）",
+      "value": "节省 $49.75–$99.75；月付计划折扣每月持续",
+      "value_score": 50,
+      "verified_at": "2026-11-13",
+      "official_link_verified": true,
+      "last_checked": "2026-11-30 21:20 UTC"
+    },
+    {
+      "category": "ai",
+      "conditions": "结账时输入 LEO20；优惠码 2026-11-03 验证有效；免费版每日 150 代币无需付费",
+      "cost_type": "需要充值",
+      "end": "2026-11-30",
+      "id": "leonardo-leo20",
+      "name": "Leonardo.Ai 优惠码 LEO20（全订阅 8 折）",
+      "official_link": "https://aicredits.tech/blog/free-ai-image-generators-compared",
+      "regions": [
+        "全球"
+      ],
+      "risk": "优惠码可能提前失效，结账时以实际价格为准 官方活动页直链待确认，当前链接为可信汇总页，请以官网为准。",
+      "source": "AI Credits 免费AI生图对比（2026-11-06）",
+      "source_link": "https://aicredits.tech/blog/free-ai-image-generators-compared",
+      "start": null,
+      "status": "expired",
+      "steps": [
+        "注册 Leonardo.Ai 账号",
+        "免费版每日领 150 代币试用",
+        "订阅时输入 LEO20 享 8 折"
+      ],
+      "summary": "优惠码 LEO20 全订阅计划 8 折；免费版每日 150 代币可日常作画",
+      "value": "订阅 8 折；免费版每日 150 代币",
+      "value_score": 45,
+      "verified_at": "2026-11-13",
+      "official_link_verified": false,
+      "last_checked": "2026-11-30 22:20 UTC"
     }
   ]
 }
