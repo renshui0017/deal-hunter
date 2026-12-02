@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-02T14:39:45Z",
+  "run_at": "2026-12-02T15:10:01Z",
   "sources": [
     {
       "name": "Reddit r/freebies",
@@ -14,7 +14,7 @@
     {
       "name": "Reddit r/CryptoAirdrop",
       "ok": false,
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "name": "free-nodes releases",
@@ -59,43 +59,43 @@
   ],
   "link_checks": [
     {
-      "id": "other-free-nodes-zhuhaiuk",
+      "id": "asentum-testnet-xp",
       "http": 200
     },
     {
-      "id": "mexc-daily-checkin-s2",
+      "id": "openart-90-credits",
       "http": 200
     },
     {
-      "id": "midjourney-annual-20off",
+      "id": "kalos-testnet-points",
       "http": 200
     },
     {
-      "id": "suno-free-plan-50",
+      "id": "hsbc-hk-mainland-dining-3pct",
       "http": 200
     },
     {
-      "id": "google-ai-pro-student-year",
+      "id": "github-student-pack",
       "http": 200
     },
     {
-      "id": "chase-total-checking-400",
+      "id": "keybank-select-500",
       "http": 200
     },
     {
-      "id": "oracle-always-free",
+      "id": "aws-free-plan-200",
       "http": 200
     },
     {
-      "id": "ai-gemini-4-hydrogen-free",
+      "id": "ai-ant-ling-32-flash-free",
       "http": 200
     },
     {
-      "id": "hsbc-premier-3000",
+      "id": "scb-hk-priority-private",
       "http": 200
     },
     {
-      "id": "mexc-global-card",
+      "id": "perplexity-edu-pro-half",
       "http": 200
     }
   ],
