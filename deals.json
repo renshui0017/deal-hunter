@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:57:49Z",
+  "updated_at": "2026-12-02T17:28:08Z",
   "deals": [
     {
       "category": "ai",
@@ -57,7 +57,7 @@
       "value_score": 90,
       "verified_at": "2026-11-13",
       "official_link_verified": true,
-      "last_checked": "2026-12-02 15:10 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "bank",
@@ -170,7 +170,7 @@
       "value_score": 80,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 15:10 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "vps",
@@ -198,7 +198,7 @@
       "value_score": 80,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 15:10 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "ai",
@@ -226,7 +226,7 @@
       "value_score": 78,
       "verified_at": "2026-11-13",
       "official_link_verified": true,
-      "last_checked": "2026-12-02 15:10 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "bank",
@@ -460,7 +460,7 @@
       "value_score": 65,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 15:10 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "ai",
@@ -488,7 +488,7 @@
       "value_score": 65,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 15:10 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "crypto",
@@ -627,7 +627,7 @@
       "value_score": 55,
       "verified_at": "2026-11-13",
       "official_link_verified": true,
-      "last_checked": "2026-12-02 14:39 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "crypto",
@@ -655,7 +655,7 @@
       "value_score": 55,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 14:39 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "crypto",
@@ -739,7 +739,7 @@
       "value_score": 55,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 14:39 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "crypto",
@@ -823,7 +823,7 @@
       "value_score": 50,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 14:39 UTC"
+      "last_checked": "2026-12-02 17:28 UTC"
     },
     {
       "category": "ai",
