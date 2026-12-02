@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:44:20Z",
+  "updated_at": "2026-12-02T03:14:37Z",
   "deals": [
     {
       "category": "ai",
@@ -29,7 +29,7 @@
       "value_score": 90,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 00:47 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "software",
@@ -86,7 +86,7 @@
       "value_score": 85,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 00:47 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "vps",
@@ -114,7 +114,7 @@
       "value_score": 85,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 00:47 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "ai",
@@ -142,7 +142,7 @@
       "value_score": 82,
       "verified_at": "2026-11-13",
       "official_link_verified": true,
-      "last_checked": "2026-12-02 00:47 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "bank",
@@ -376,7 +376,7 @@
       "value_score": 70,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 00:47 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "crypto",
@@ -432,7 +432,7 @@
       "value_score": 65,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-02 00:47 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "bank",
@@ -767,7 +767,7 @@
       "value_score": 50,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 23:05 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "crypto",
@@ -851,7 +851,7 @@
       "value_score": 50,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 23:05 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "crypto",
@@ -907,7 +907,7 @@
       "value_score": 40,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 23:05 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "bank",
@@ -935,7 +935,7 @@
       "value_score": 40,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 23:05 UTC"
+      "last_checked": "2026-12-02 03:14 UTC"
     },
     {
       "category": "software",
