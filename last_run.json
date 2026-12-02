@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-02T21:23:51Z",
+  "run_at": "2026-12-02T22:54:49Z",
   "sources": [
     {
       "name": "Reddit r/freebies",
@@ -44,7 +44,7 @@
     {
       "name": "GitHub Student Pack",
       "url": "https://education.github.com/pack",
-      "note": "HTTP 状态变化：error → 200"
+      "note": "页面内容有变动，请人工查看是否有新优惠或规则变化"
     },
     {
       "name": "Oracle Cloud 免费层",
@@ -59,43 +59,43 @@
   ],
   "link_checks": [
     {
-      "id": "grass-stage2-usdc-claim",
+      "id": "mexc-global-card",
       "http": 200
     },
     {
-      "id": "asentum-testnet-xp",
+      "id": "dbs-treasures-hk-53800",
       "http": 200
     },
     {
-      "id": "openart-90-credits",
+      "id": "bitunix-new-user-rewards",
       "http": 200
     },
     {
-      "id": "kalos-testnet-points",
+      "id": "uupay-virtual-card",
       "http": 200
     },
     {
-      "id": "hsbc-hk-mainland-dining-3pct",
+      "id": "deskrest-lifetime-5",
+      "http": 403
+    },
+    {
+      "id": "keybank-select-500",
       "http": 200
     },
     {
-      "id": "google-ai-pro-student-year",
+      "id": "aws-free-plan-200",
       "http": 200
     },
     {
-      "id": "chase-total-checking-400",
+      "id": "ai-ant-ling-32-flash-free",
       "http": 200
     },
     {
-      "id": "oracle-always-free",
+      "id": "scb-hk-priority-private",
       "http": 200
     },
     {
-      "id": "ai-gemini-4-hydrogen-free",
-      "http": 200
-    },
-    {
-      "id": "hsbc-premier-3000",
+      "id": "perplexity-edu-pro-half",
       "http": 200
     }
   ],
