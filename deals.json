@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:05:02Z",
+  "updated_at": "2026-12-02T00:47:19Z",
   "deals": [
     {
       "category": "ai",
@@ -29,7 +29,7 @@
       "value_score": 90,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 20:59 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "category": "software",
@@ -86,7 +86,7 @@
       "value_score": 85,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 20:59 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "category": "vps",
@@ -114,7 +114,7 @@
       "value_score": 85,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 20:59 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "category": "ai",
@@ -142,7 +142,7 @@
       "value_score": 82,
       "verified_at": "2026-11-13",
       "official_link_verified": true,
-      "last_checked": "2026-12-01 20:59 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "category": "bank",
@@ -376,36 +376,7 @@
       "value_score": 70,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 20:59 UTC"
-    },
-    {
-      "category": "crypto",
-      "conditions": "需在 BingX 活动页报名；持有 BingX Card（虚拟卡）并消费；完成首存与首次合约交易任务；每项奖励数量有限",
-      "cost_type": "需要交易量",
-      "end": "2026-12-01",
-      "id": "bingx-card-spending-nov26",
-      "name": "BingX Card 消费奖励活动",
-      "official_link": "https://fxtextbook.com/en/crypto/bonus",
-      "regions": [
-        "全球（BingX Card 可用地区）"
-      ],
-      "risk": "奖励数量有限；合约交易有爆仓风险；截止时间为 JST 2026-12-01 00:59 官方活动页直链待确认，当前链接为可信汇总页，请以官网为准。",
-      "source": "FX Textbook 交易所优惠汇总",
-      "source_link": "https://fxtextbook.com/en/crypto/bonus",
-      "start": null,
-      "status": "active",
-      "steps": [
-        "在 BingX 活动页报名",
-        "开通并使用 BingX Card 消费",
-        "完成首存与首次合约交易任务",
-        "奖励自动到账"
-      ],
-      "summary": "用 BingX 虚拟卡消费并完成首存与首次合约交易任务，每人最高领 $245 奖励",
-      "value": "最高 $245/人",
-      "value_score": 65,
-      "verified_at": "2026-11-13",
-      "official_link_verified": false,
-      "last_checked": "2026-12-01 22:34 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "category": "crypto",
@@ -461,7 +432,7 @@
       "value_score": 65,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 20:29 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "category": "bank",
@@ -489,7 +460,7 @@
       "value_score": 65,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 20:29 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "category": "ai",
@@ -713,7 +684,7 @@
       "value_score": 55,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 20:29 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "category": "ucard",
@@ -741,7 +712,7 @@
       "value_score": 55,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 20:29 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "category": "ai",
@@ -992,7 +963,7 @@
       "value_score": 30,
       "verified_at": "2026-11-13",
       "official_link_verified": false,
-      "last_checked": "2026-12-01 20:29 UTC"
+      "last_checked": "2026-12-02 00:47 UTC"
     },
     {
       "id": "auto-ec31b63266ba",
@@ -1275,33 +1246,6 @@
       ],
       "summary": "注册时输入优惠码 N8FV3F 得 $25 免费云额度（60 天有效），可部署高性能云服务器；推荐好友另得 $50",
       "value": "$25 云额度（60 天）",
-      "value_score": 45,
-      "verified_at": "2026-11-13",
-      "official_link_verified": false
-    },
-    {
-      "category": "software",
-      "conditions": "年付计划使用优惠码 BREVOFRIDAY25；可先注册免费计划试用",
-      "cost_type": "需要充值",
-      "end": "2026-12-01",
-      "id": "brevo-bf-40off",
-      "name": "Brevo 黑五邮件营销年付 4 折（码 BREVOFRIDAY25）",
-      "official_link": "https://www.99signals.com/black-friday-deals-entrepreneurs/",
-      "regions": [
-        "全球"
-      ],
-      "risk": "优惠码名称含 25 疑似 2025 年旧码复用，未在 Brevo 官网核实，可能已失效；结账时以实际价格为准 官方活动页直链待确认，当前链接为可信汇总页，请以官网为准。",
-      "source": "99signals 黑五创业者优惠汇总",
-      "source_link": "https://www.99signals.com/black-friday-deals-entrepreneurs/",
-      "start": null,
-      "status": "unverified",
-      "steps": [
-        "注册 Brevo 免费计划试用",
-        "确认需要后选择年付计划",
-        "结账时输入 BREVOFRIDAY25"
-      ],
-      "summary": "邮件营销工具 Brevo 年付计划 4 折，优惠码 BREVOFRIDAY25，另有免费计划可先试用",
-      "value": "年付计划节省 40%",
       "value_score": 45,
       "verified_at": "2026-11-13",
       "official_link_verified": false
