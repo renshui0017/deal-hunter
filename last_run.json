@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-03T04:41:06Z",
+  "run_at": "2026-12-03T05:11:25Z",
   "sources": [
     {
       "name": "Reddit r/freebies",
@@ -9,7 +9,7 @@
     {
       "name": "Reddit r/beermoney",
       "ok": false,
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "name": "Reddit r/CryptoAirdrop",
@@ -59,43 +59,43 @@
   ],
   "link_checks": [
     {
-      "id": "railway-free-vm-ssh",
+      "id": "other-free-nodes-zhuhaiuk",
       "http": 200
     },
     {
-      "id": "appsumo-black-friday-2026",
+      "id": "mexc-daily-checkin-s2",
       "http": 200
     },
     {
-      "id": "bydfi-ai-token-fiesta",
+      "id": "midjourney-annual-20off",
       "http": 200
     },
     {
-      "id": "allscale-points",
+      "id": "suno-free-plan-50",
       "http": 200
     },
     {
-      "id": "keybank-select-500",
+      "id": "github-student-pack",
       "http": 200
     },
     {
-      "id": "aws-free-plan-200",
+      "id": "sofi-checking-400",
+      "http": 403
+    },
+    {
+      "id": "software-firefox-vpn-unlimited",
       "http": 200
     },
     {
-      "id": "ai-ant-ling-32-flash-free",
+      "id": "bybit-card-welcome-120",
+      "http": 403
+    },
+    {
+      "id": "azure-for-students-100",
       "http": 200
     },
     {
-      "id": "mexc-global-card",
-      "http": 200
-    },
-    {
-      "id": "scb-hk-priority-private",
-      "http": 200
-    },
-    {
-      "id": "perplexity-edu-pro-half",
+      "id": "standx-dusd-claim",
       "http": 200
     }
   ],
