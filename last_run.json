@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T08:51:43Z",
+  "run_at": "2026-12-04T09:21:59Z",
   "sources": [
     {
       "name": "Reddit r/freebies",
@@ -59,43 +59,43 @@
   ],
   "link_checks": [
     {
-      "id": "dbs-treasures-hk-53800",
+      "id": "railway-free-vm-ssh",
       "http": 200
     },
     {
-      "id": "bitunix-new-user-rewards",
+      "id": "appsumo-black-friday-2026",
       "http": 200
     },
     {
-      "id": "uupay-virtual-card",
+      "id": "bydfi-ai-token-fiesta",
       "http": 200
     },
     {
-      "id": "deskrest-lifetime-5",
+      "id": "allscale-points",
+      "http": 200
+    },
+    {
+      "id": "github-student-pack",
+      "http": 200
+    },
+    {
+      "id": "sofi-checking-400",
       "http": 403
     },
     {
-      "id": "keybank-select-500",
+      "id": "software-firefox-vpn-unlimited",
       "http": 200
     },
     {
-      "id": "aws-free-plan-200",
+      "id": "bybit-card-welcome-120",
+      "http": 403
+    },
+    {
+      "id": "azure-for-students-100",
       "http": 200
     },
     {
-      "id": "ai-ant-ling-32-flash-free",
-      "http": 200
-    },
-    {
-      "id": "hsbc-premier-3000",
-      "http": 200
-    },
-    {
-      "id": "mexc-global-card",
-      "http": 200
-    },
-    {
-      "id": "scb-hk-priority-private",
+      "id": "grass-stage2-usdc-claim",
       "http": 200
     }
   ],
