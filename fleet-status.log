@@ -1653,3 +1653,8 @@ fleet status updated 2026-12-06T20:50:53Z
 fleet status updated 2026-12-06T21:06:00Z
 fleet status updated 2026-12-06T21:21:06Z
 fleet status updated 2026-12-06T21:36:12Z
+curl: (7) Failed to connect to purge.jsdelivr.net port 443 after 7 ms: Could not connect to server
+curl: (7) Failed to connect to daddy1369.lxi.be port 443 after 14 ms: Could not connect to server
+mirror upload failed: fleet-status.json
+fleet status updated 2026-12-06T22:32:54Z
+fleet status updated 2026-12-06T22:47:59Z
