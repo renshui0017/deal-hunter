@@ -2478,3 +2478,12 @@ done: +0 new, 0 expired, 52 deals total, 4 sources
 mirrored to LXI
 pushed + jsDelivr purged
 done: +0 new, 1 expired, 51 deals total, 4 sources
+curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+mirror upload failed: deals.json
+curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+mirror upload failed: last_run.json
+curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading
+mirror upload failed: archive.json
+mirrored to LXI
+pushed + jsDelivr purged
+done: +0 new, 0 expired, 51 deals total, 4 sources

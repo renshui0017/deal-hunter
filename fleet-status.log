@@ -1661,3 +1661,7 @@ fleet status updated 2026-12-06T22:47:59Z
 fleet status updated 2026-12-06T23:03:06Z
 fleet status updated 2026-12-06T23:18:12Z
 fleet status updated 2026-12-07T00:39:50Z
+curl: (56) OpenSSL SSL_read: OpenSSL/3.5.7: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+mirror upload failed: fleet-status.json
+fleet status updated 2026-12-07T00:54:56Z
+fleet status updated 2026-12-07T01:11:36Z
