@@ -337,6 +337,34 @@
       "value_score": 45,
       "verified_at": "2026-11-13",
       "official_link_verified": false
+    },
+    {
+      "category": "crypto",
+      "conditions": "5 项任务各 1 次抽奖（最多 5 次）：注册、完成高级 KYC、净入金 100 USDT、交易合约、邀请好友；中奖概率未公布",
+      "cost_type": "需要充值",
+      "end": "2026-12-06",
+      "id": "bydfi-ai-token-fiesta",
+      "name": "BYDFi AI 代币嘉年华（抽 H200 与 Claude Pro 年会员）",
+      "official_link": "https://fxtextbook.com/en/crypto/bonus",
+      "regions": [
+        "全球（部分地区受限）"
+      ],
+      "risk": "纯抽奖，中奖率未公布，大概率不中；需净入金 100 USDT 与合约交易；截止时间为 JST 2026-12-06 19:00 官方活动页直链待确认，当前链接为可信汇总页，请以官网为准。",
+      "source": "FX Textbook 交易所优惠汇总",
+      "source_link": "https://fxtextbook.com/en/crypto/bonus",
+      "start": null,
+      "status": "expired",
+      "steps": [
+        "在 BYDFi 活动页报名",
+        "逐项完成 5 个任务获得抽奖次数",
+        "参与抽奖"
+      ],
+      "summary": "完成 5 项任务各得一次抽奖机会，奖品包括 NVIDIA H200 加速卡、Claude Pro 与 ChatGPT Pro 一年会员",
+      "value": "头奖 NVIDIA H200（价值数万美元），另有 Claude Pro / ChatGPT Pro 年会员",
+      "value_score": 50,
+      "verified_at": "2026-11-13",
+      "official_link_verified": false,
+      "last_checked": "2026-12-06 21:37 UTC"
     }
   ]
 }
