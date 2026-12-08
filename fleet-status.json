@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T12:59:18Z",
+  "updated_at": "2026-12-08T13:14:24Z",
   "items": {
-    "instabox": {"status": "running", "detail": "up 1 week, 1 day, 19 hours, 32 minutes；xray none；代理端口 none；采集循环 running"},
-    "cloady": {"status": "online", "detail": "usw-node 在线（404 为代理节点正常响应）；白嫖雷达在线"},
+    "instabox": {"status": "running", "detail": "up 1 week, 1 day, 19 hours, 47 minutes；xray none；代理端口 none；采集循环 running"},
+    "cloady": {"status": "online", "detail": "usw-node HTTP 502；白嫖雷达 HTTP 503"},
     "lxi": {"status": "online", "detail": "首页 HTTP 200，配置 HTTP 200"},
     "tinkerhost": {"status": "online", "detail": "HTTP 200，HTTPS 200"},
     "aeonfree": {"status": "online", "detail": "3/3 在线（zya 200，hstn 200，iceiy 200）"}
