@@ -1,26 +1,26 @@
 {
   "https://ai.google.dev/gemini-api/docs/pricing": {
     "status": 200,
-    "hash": "303933f363e43065"
+    "hash": "17c6399fdaae0ac2"
   },
   "https://www.anthropic.com/pricing": {
     "status": 200,
-    "hash": "4ab388766384e99a"
+    "hash": "1331b9fe67b25f86"
   },
   "https://openai.com/api/pricing/": {
     "status": 200,
-    "hash": "d2aaf7bb6e68f7ab"
+    "hash": "9523e83a00d53cc1"
   },
   "https://education.github.com/pack": {
     "status": 200,
-    "hash": "13e7dc7232f1d88c"
+    "hash": "7953aa923ebe022f"
   },
   "https://www.oracle.com/cloud/free/": {
     "status": 200,
-    "hash": "6860b57fbfccc602"
+    "hash": "b6c54c8ff2006482"
   },
   "https://www.cloudflare.com/plans/free/": {
     "status": 200,
-    "hash": "d6fe4f3f9de832b8"
+    "hash": "dcba02e2d894eea8"
   }
 }
