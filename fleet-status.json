@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T05:24:03Z",
+  "updated_at": "2026-12-10T05:39:09Z",
   "items": {
-    "instabox": {"status": "running", "detail": "up 1 week, 2 days, 20 hours, 13 minutes；xray none；代理端口 none；采集循环 running"},
+    "instabox": {"status": "running", "detail": "up 1 week, 2 days, 20 hours, 29 minutes；xray none；代理端口 none；采集循环 running"},
     "cloady": {"status": "online", "detail": "usw-node HTTP 502；白嫖雷达 HTTP 503"},
     "lxi": {"status": "online", "detail": "首页 HTTP 200，配置 HTTP 200"},
     "tinkerhost": {"status": "online", "detail": "HTTP 200，HTTPS 200"},
